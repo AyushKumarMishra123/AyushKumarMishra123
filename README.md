@@ -1,6 +1,6 @@
 
 <!-- ===================================================== -->
-<!--           AYUSH KUMAR MISHRA - PROFILE README          -->
+<!--             AYUSH KUMAR MISHRA - PROFILE               -->
 <!-- ===================================================== -->
 
 <div align="center">
@@ -12,11 +12,9 @@
 <a href="https://github.com/AyushKumarMishra123">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" alt="GitHub"/>
 </a>
-
 <a href="https://www.linkedin.com/in/ayush-kumar-mishra-088679381/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
 </a>
-
 <a href="mailto:bitumishra30@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
@@ -24,16 +22,6 @@
 <br/><br/>
 
 <img src="https://hits.sh/github.com/AyushKumarMishra123.svg?label=PROFILE%20VIEWS&color=2563eb" alt="Profile views"/>
-
-</div>
-
----
-
-## 📅 My GitHub Contribution Heatmap
-
-<div align="center">
-
-<img src="https://ghchart.rshah.org/2ea44f/AyushKumarMishra123" alt="Ayush's GitHub Contribution Heatmap" width="100%"/>
 
 </div>
 
@@ -150,7 +138,7 @@ I enjoy exploring real-world codebases, fixing issues, improving documentation, 
 
 ---
 
-## 🔥 GitHub Streak
+## 📈 GitHub Activity
 
 <div align="center">
 
